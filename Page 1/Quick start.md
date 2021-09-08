@@ -1,0 +1,4 @@
+- clone repo
+- `npm run build`
+- `npm install`
+- `npm start`
